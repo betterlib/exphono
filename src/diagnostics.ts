@@ -73,7 +73,7 @@ export const DIAGNOSTICS = {
 
 export type DiagnosticCode = keyof typeof DIAGNOSTICS
 
-const DOCS_BASE = 'https://github.com/otnc/exphono/blob/main/docs/errors.md'
+const DOCS_BASE = 'https://github.com/betterlib/exphono/blob/main/docs/errors.md'
 
 /** Base class for errors ExpHono throws. */
 export class ExpHonoError extends Error {

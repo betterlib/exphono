@@ -3,8 +3,8 @@
 > Run your Express app on Hono. A migration-first Express compatibility layer for Node.js, Cloudflare Workers, Deno and Bun.
 
 [![npm](https://img.shields.io/npm/v/exphono)](https://www.npmjs.com/package/exphono)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/otnc/exphono/ci.yml?branch=main)](https://github.com/otnc/exphono/actions)
-[![GitHub](https://img.shields.io/github/license/otnc/exphono)](https://github.com/otnc/exphono/blob/main/LICENSE)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/betterlib/exphono/ci.yml?branch=main)](https://github.com/betterlib/exphono/actions)
+[![GitHub](https://img.shields.io/github/license/betterlib/exphono)](https://github.com/betterlib/exphono/blob/main/LICENSE)
 [![Node](https://img.shields.io/node/v/exphono)](https://www.npmjs.com/package/exphono)
 
 ExpHono re-implements the Express API on top of [Hono](https://hono.dev), so an existing Express app can run unmodified on runtimes Express itself cannot reach — Cloudflare Workers, Deno and Bun — while still working on Node.js. The goal is migration, not a rewrite: keep writing `app.get(...)`, `req.query`, `res.json(...)` and the middleware you already have.
