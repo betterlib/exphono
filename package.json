@@ -14,13 +14,13 @@
     "bun",
     "edge"
   ],
-  "homepage": "https://github.com/otnc/exphono#readme",
+  "homepage": "https://github.com/betterlib/exphono#readme",
   "bugs": {
-    "url": "https://github.com/otnc/exphono/issues"
+    "url": "https://github.com/betterlib/exphono/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/exphono.git"
+    "url": "git+https://github.com/betterlib/exphono.git"
   },
   "license": "MIT",
   "author": "otoneko.",
