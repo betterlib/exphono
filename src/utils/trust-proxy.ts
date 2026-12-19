@@ -5,11 +5,7 @@
  */
 
 export type TrustSetting =
-  | boolean
-  | number
-  | string
-  | string[]
-  | ((addr: string, hopIndex: number) => boolean)
+  boolean | number | string | string[] | ((addr: string, hopIndex: number) => boolean)
 
 export type TrustFn = (addr: string, hopIndex: number) => boolean
 

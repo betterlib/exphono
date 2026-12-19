@@ -22,14 +22,7 @@ export type CompatMode = '4' | '5'
 
 /** Object the API lives on. */
 export type ApiTarget =
-  | 'module'
-  | 'app'
-  | 'request'
-  | 'response'
-  | 'router'
-  | 'route'
-  | 'layer'
-  | 'view'
+  'module' | 'app' | 'request' | 'response' | 'router' | 'route' | 'layer' | 'view'
 
 /** `setting` and `event` are not real properties, so surface tests skip them. */
 export type ApiKind = 'method' | 'getter' | 'property' | 'setting' | 'event'
